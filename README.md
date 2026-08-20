@@ -114,10 +114,6 @@ I design and build complete digital products — from responsive interfaces and 
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=steve-deffo&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics">
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=steve-deffo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages">
-
-<br>
 
 <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=steve-deffo&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph">
 
