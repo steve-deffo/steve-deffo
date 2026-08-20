@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07111f"/>
+    <stop offset=".48" stop-color="#0f2451"/>
+    <stop offset="1" stop-color="#071827"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" x2="1">
+    <stop stop-color="#38bdf8"/><stop offset=".5" stop-color="#2563eb"/><stop offset="1" stop-color="#22d3ee"/>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .mono{font-family:'Segoe UI',Arial,sans-serif}.code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .dash{stroke-dasharray:14 16;animation:flow 8s linear infinite}.pulse{animation:pulse 3s ease-in-out infinite}
+    .float1{animation:float 6s ease-in-out infinite}.float2{animation:float 7s ease-in-out infinite reverse}
+    @keyframes flow{to{stroke-dashoffset:-300}}@keyframes pulse{50%{opacity:.38}}
+    @keyframes float{50%{transform:translateY(-12px)}}
+  </style>
+</defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<rect x="1.5" y="1.5" width="1197" height="357" rx="26.5" fill="none" stroke="url(#line)" stroke-width="3"/>
+<path class="dash" d="M0 286 C190 230 335 342 520 286 S880 230 1200 286" fill="none" stroke="url(#line)" stroke-width="3" opacity=".7"/>
+<circle class="pulse" cx="1040" cy="72" r="105" fill="#2563eb" opacity=".14" filter="url(#glow)"/>
+<circle class="pulse" cx="110" cy="305" r="75" fill="#22d3ee" opacity=".10" filter="url(#glow)"/>
+<g class="float1">
+ <rect x="86" y="62" width="270" height="152" rx="16" fill="#091a30" stroke="#1e4e80"/>
+ <circle cx="109" cy="85" r="5" fill="#fb7185"/><circle cx="127" cy="85" r="5" fill="#fbbf24"/><circle cx="145" cy="85" r="5" fill="#4ade80"/>
+ <text x="108" y="122" class="code" font-size="15" fill="#64748b">// product-minded engineer</text>
+ <text x="108" y="153" class="code" font-size="16" fill="#38bdf8">const</text>
+ <text x="158" y="153" class="code" font-size="16" fill="#f8fafc"> impact =</text>
+ <text x="108" y="182" class="code" font-size="16" fill="#a78bfa"> idea → code → users</text>
+</g>
+<g class="mono">
+ <text x="600" y="112" text-anchor="middle" font-size="54" font-weight="800" fill="#f8fafc">STEVE DEFFO</text>
+ <text x="600" y="158" text-anchor="middle" font-size="22" font-weight="600" fill="#38bdf8">FULL-STACK · AI · CLOUD ENGINEERING</text>
+ <text x="600" y="202" text-anchor="middle" font-size="17" fill="#cbd5e1">Building useful software from Abu Dhabi to the world</text>
+</g>
+<g class="float2">
+ <rect x="880" y="180" width="238" height="88" rx="16" fill="#091a30" stroke="#1e4e80"/>
+ <circle cx="910" cy="211" r="9" fill="#22c55e" filter="url(#glow)"/>
+ <text x="932" y="217" class="code" font-size="15" fill="#e2e8f0">available_to_build</text>
+ <rect x="905" y="238" width="185" height="4" rx="2" fill="#16304c"/>
+ <rect x="905" y="238" width="145" height="4" rx="2" fill="url(#line)"><animate attributeName="width" values="40;185;145;40" dur="5s" repeatCount="indefinite"/></rect>
+</g>
+<g fill="#38bdf8">
+ <circle cx="430" cy="70" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+ <circle cx="760" cy="278" r="4"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="815" cy="62" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></circle>
+</g>
+</svg>
