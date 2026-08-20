@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080f1d"/><stop offset="1" stop-color="#0e1b31"/></linearGradient>
+ <linearGradient id="ai"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+ <linearGradient id="edu"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient>
+ <linearGradient id="event"><stop stop-color="#22c55e"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+ <linearGradient id="web3"><stop stop-color="#facc15"/><stop offset="1" stop-color="#f97316"/></linearGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <style>
+ .t{font-family:'Segoe UI',Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+ .card{fill:#0b1628;stroke:#213753;stroke-width:2}.scan{animation:scan 5s linear infinite}
+ @keyframes scan{0%{transform:translateX(-400px)}100%{transform:translateX(1300px)}}
+ </style>
+ <clipPath id="clip"><rect width="1200" height="590" rx="25"/></clipPath>
+</defs>
+<rect width="1200" height="590" rx="25" fill="url(#bg)" stroke="#1e3a5f" stroke-width="2"/>
+<g clip-path="url(#clip)" opacity=".12" class="scan"><rect x="-250" y="-100" width="130" height="800" transform="rotate(20)" fill="#38bdf8"/></g>
+<text x="55" y="66" class="t" font-size="27" font-weight="800" fill="#f8fafc">SELECTED PRODUCTS</text>
+<text x="55" y="96" class="m" font-size="14" fill="#64748b">Four products. Four different engineering challenges.</text>
+<!-- AgentFlow -->
+<g transform="translate(45 125)">
+ <rect class="card" width="535" height="190" rx="20"/>
+ <rect width="8" height="190" rx="4" fill="url(#ai)"/>
+ <circle cx="62" cy="52" r="27" fill="#18163a" stroke="#8b5cf6"/><path d="M50 52h24M62 40v24" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/>
+ <text x="108" y="49" class="t" font-size="25" font-weight="750" fill="#f8fafc">AgentFlow</text>
+ <text x="108" y="74" class="m" font-size="13" fill="#a78bfa">HUMAN-IN-THE-LOOP AI</text>
+ <text x="35" y="115" class="t" font-size="15" fill="#cbd5e1">AI agents grounded in policy, with confidence</text>
+ <text x="35" y="139" class="t" font-size="15" fill="#cbd5e1">scoring, RAG, audit logs, and safe escalation.</text>
+ <g class="m" font-size="12"><text x="35" y="173" fill="#38bdf8">NEXT.JS</text><text x="115" y="173" fill="#a78bfa">PGVECTOR</text><text x="210" y="173" fill="#4ade80">SUPABASE</text><text x="302" y="173" fill="#f472b6">ANTHROPIC</text></g>
+</g>
+<!-- Desert Quest -->
+<g transform="translate(620 125)">
+ <rect class="card" width="535" height="190" rx="20"/>
+ <rect width="8" height="190" rx="4" fill="url(#edu)"/>
+ <circle cx="62" cy="52" r="27" fill="#302014" stroke="#f59e0b"/><path d="M45 57q17-28 34 0M51 57h22" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"/>
+ <text x="108" y="49" class="t" font-size="25" font-weight="750" fill="#f8fafc">Desert Quest</text>
+ <text x="108" y="74" class="m" font-size="13" fill="#f59e0b">AI + GAMIFIED EDUCATION</text>
+ <text x="35" y="115" class="t" font-size="15" fill="#cbd5e1">Bilingual math learning with AI tutoring, adaptive</text>
+ <text x="35" y="139" class="t" font-size="15" fill="#cbd5e1">difficulty, UAE context, rewards, and RTL support.</text>
+ <g class="m" font-size="12"><text x="35" y="173" fill="#38bdf8">NEXT.JS</text><text x="115" y="173" fill="#f59e0b">AI TUTOR</text><text x="205" y="173" fill="#4ade80">ZUSTAND</text><text x="290" y="173" fill="#f472b6">RTL / ARABIC</text></g>
+</g>
+<!-- Events -->
+<g transform="translate(45 345)">
+ <rect class="card" width="535" height="190" rx="20"/>
+ <rect width="8" height="190" rx="4" fill="url(#event)"/>
+ <circle cx="62" cy="52" r="27" fill="#102b27" stroke="#22c55e"/><rect x="49" y="41" width="26" height="25" rx="4" fill="none" stroke="#4ade80" stroke-width="3"/><path d="M49 49h26M55 37v8M69 37v8" stroke="#4ade80" stroke-width="3"/>
+ <text x="108" y="49" class="t" font-size="25" font-weight="750" fill="#f8fafc">FortyTwoEvents</text>
+ <text x="108" y="74" class="m" font-size="13" fill="#22c55e">FULL-STACK COMMUNITY PLATFORM</text>
+ <text x="35" y="115" class="t" font-size="15" fill="#cbd5e1">Event discovery, registration, authentication,</text>
+ <text x="35" y="139" class="t" font-size="15" fill="#cbd5e1">administration, and responsive product design.</text>
+ <g class="m" font-size="12"><text x="35" y="173" fill="#38bdf8">REACT</text><text x="100" y="173" fill="#4ade80">EXPRESS</text><text x="185" y="173" fill="#60a5fa">POSTGRES</text><text x="278" y="173" fill="#f472b6">DRIZZLE</text></g>
+</g>
+<!-- GulfGuard -->
+<g transform="translate(620 345)">
+ <rect class="card" width="535" height="190" rx="20"/>
+ <rect width="8" height="190" rx="4" fill="url(#web3)"/>
+ <circle cx="62" cy="52" r="27" fill="#302513" stroke="#facc15"/><path d="M62 35l17 8v13c0 12-8 20-17 25-9-5-17-13-17-25V43z" fill="none" stroke="#fde047" stroke-width="3"/>
+ <text x="108" y="49" class="t" font-size="25" font-weight="750" fill="#f8fafc">GulfGuard Vault</text>
+ <text x="108" y="74" class="m" font-size="13" fill="#facc15">NON-CUSTODIAL WEB3 VAULT</text>
+ <text x="35" y="115" class="t" font-size="15" fill="#cbd5e1">On-chain deposits and withdrawals with wallet</text>
+ <text x="35" y="139" class="t" font-size="15" fill="#cbd5e1">integration, transaction history, and risk signals.</text>
+ <g class="m" font-size="12"><text x="35" y="173" fill="#facc15">SOLIDITY</text><text x="120" y="173" fill="#38bdf8">ETHERS.JS</text><text x="220" y="173" fill="#f97316">HARDHAT</text><text x="310" y="173" fill="#4ade80">BNB CHAIN</text></g>
+</g>
+<circle cx="1120" cy="57" r="6" fill="#22c55e" filter="url(#g)"><animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/></circle>
+<text x="1102" y="63" text-anchor="end" class="m" font-size="12" fill="#64748b">LIVE SYSTEMS</text>
+</svg>
