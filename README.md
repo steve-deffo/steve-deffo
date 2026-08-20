@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:2563eb,100:06b6d4&text=Steve%20Deffo&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20Developer%20%C2%B7%20Software%20Engineer&descAlignY=58&descSize=18" alt="Steve Deffo banner">
+<img width="100%" src="./assets/hero.svg" alt="Steve Deffo — Full-Stack, AI and Cloud Engineer">
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI-powered+products;Creating+full-stack+web+and+mobile+experiences;Engineering+cloud-ready+solutions;Turning+real+problems+into+useful+software" alt="Animated introduction">
@@ -35,18 +35,7 @@ I design and build complete digital products — from responsive interfaces and 
 
 <div align="center">
 
-<a href="https://github.com/steve-deffo/agentflow">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=steve-deffo&repo=agentflow&theme=tokyonight&hide_border=true" alt="AgentFlow">
-</a>
-<a href="https://github.com/steve-deffo/desert-quest">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=steve-deffo&repo=desert-quest&theme=tokyonight&hide_border=true" alt="Desert Quest">
-</a>
-<a href="https://github.com/steve-deffo/FortyTwoEvents">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=steve-deffo&repo=FortyTwoEvents&theme=tokyonight&hide_border=true" alt="FortyTwoEvents">
-</a>
-<a href="https://github.com/steve-deffo/gulfguard-vault">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=steve-deffo&repo=gulfguard-vault&theme=tokyonight&hide_border=true" alt="GulfGuard Vault">
-</a>
+<img width="100%" src="./assets/projects.svg" alt="AgentFlow, Desert Quest, FortyTwoEvents and GulfGuard Vault project showcase">
 
 </div>
 
@@ -148,6 +137,6 @@ I design and build complete digital products — from responsive interfaces and 
 [![Explore projects](https://img.shields.io/badge/Explore_my_projects-181717?style=for-the-badge&logo=github)](https://github.com/steve-deffo?tab=repositories)
 [![Try Desert Quest](https://img.shields.io/badge/Try_Desert_Quest-000000?style=for-the-badge&logo=vercel)](https://desert-quest.vercel.app)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0f172a,50:2563eb,100:06b6d4" alt="Footer">
+<sub>Designed and built with a focus on useful products, reliable engineering, and strong user experience.</sub>
 
 </div>
